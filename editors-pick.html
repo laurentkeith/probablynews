@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor's Pick | ProbablyNews</title>
+    <!-- Google Fonts: Inter and Prompt (for Thai typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for modern icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">Probably<span>News</span></a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html" class="active">Editor's Pick</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-outline" aria-label="Search"><i class='bx bx-search'></i></button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <main style="padding-top: 120px; padding-bottom: 4rem;">
+        <article class="article-container fade-in">
+            <!-- Breadcrumb -->
+            <div class="article-breadcrumb">
+                <a href="index.html">Home</a> <i class='bx bx-chevron-right'></i>
+                <a href="editors-pick.html">Editor's Pick</a> <i class='bx bx-chevron-right'></i>
+                <span>ILC Junction Crash</span>
+            </div>
+
+            <!-- Article Header -->
+            <div class="article-header">
+                <div class="article-meta-top">
+                    <span class="tag tag-accent">Editor's Pick</span>
+                    <span class="read-time"><i class='bx bx-time-five'></i> 2 mins to read</span>
+                </div>
+                
+                <h1 class="article-title">Car crash at ILC junction</h1>
+                
+                <div class="article-author">
+                    <div class="author-info">
+                        <div class="author-avatar"><i class='bx bxs-user-circle'></i></div>
+                        <div class="author-details">
+                            <strong>By: Nonthawat Srimueang & Nannapat Thongkhum</strong>
+                            <span>March 16, 2026</span>
+                        </div>
+                    </div>
+                    <div class="article-share">
+                        <button class="btn btn-sm btn-outline"><i class='bx bx-link'></i> Share</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Image -->
+            <figure class="article-featured-image">
+                <img src="images/caraccident1.jpg" alt="Car accident at ILC junction" onerror="this.src='https://images.unsplash.com/photo-1544026220-410a56e077a7?q=80&w=1200&auto=format&fit=crop'">
+                <figcaption>Photo caption: Car accident. (Photo credit: Andrew - Kanphichet)</figcaption>
+            </figure>
+
+            <!-- Article Body -->
+            <div class="article-body">
+                <p class="lead-text">
+                    When a car crash happened between a UBU student and a staff member at the ILC T-junction (between Liberal Arts and Nursing). Luckily, no one was hurt.
+                </p>
+
+                <p>This junction is very busy because people also use it to make a U-turn. The accident happened because both drivers thought the other car would slow down. Neither of them stopped, so they crashed into each other.</p>
+
+                <!-- Second Image -->
+                <figure class="article-inline-image">
+                    <img src="images/caraccident2.jpg" alt="Car accident aftermath" onerror="this.src='https://images.unsplash.com/photo-1544257171-eeb91461944e?q=80&w=800&auto=format&fit=crop'">
+                </figure>
+
+                <blockquote class="article-quote">
+                    <i class='bx bxs-quote-alt-left quote-icon'></i>
+                    <p>“There is a speed bump there, so I thought the other driver would slow down. I just followed a motorcycle that crossed before me,”</p>
+                    <cite>— UBU student involved in the accident</cite>
+                </blockquote>
+
+                <p>Many UBU students and staff know that this junction is dangerous. The university already put speed bumps there to make cars drive slower. However, accidents still happen here very often.</p>
+
+            </div>
+
+            <!-- Article Footer Tags -->
+            <div class="article-footer-tags">
+                <span class="tag">Editor's Pick</span>
+                <span class="tag">Accidents</span>
+                <span class="tag">Traffic Safety</span>
+                <span class="tag">UBU</span>
+            </div>
+
+            <hr style="border: none; border-top: 1px solid var(--border); margin: 4rem 0;">
+
+            <!-- Student Voice Section embedded in article -->
+            <div id="student-voice" class="voice-section fade-in" style="padding: 0; margin-bottom: 0;">
+                <div class="voice-container" style="grid-template-columns: 1fr; padding: 3rem; gap: 2rem;">
+                    <div class="voice-header" style="text-align: center;">
+                        <h2>Share Your <span class="highlight">Thoughts</span></h2>
+                        <p>Have you had any close calls at the ILC junction? Share your experience below.</p>
+                    </div>
+                    
+                    <div class="feedback-wrapper">
+                        <form id="feedback-form" class="feedback-form" onsubmit="event.preventDefault(); submitFeedback();">
+                            <div class="form-group" style="display: none;">
+                                <!-- Auto-select category for article comment -->
+                                <select id="feedback-category" required>
+                                    <option value="editors-pick-comment" selected>Editor's Pick Comment</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="feedback-message">Your Comment</label>
+                                <textarea id="feedback-message" rows="4" placeholder="Share your perspective..." required></textarea>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <div class="anonymous-toggle">
+                                    <input type="checkbox" id="post-anonymous">
+                                    <label for="post-anonymous">Post Anonymously</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%;">Submit Comment <i class='bx bx-comment-detail'></i></button>
+                            </div>
+                        </form>
+                        
+                        <div id="success-state" class="success-state hidden">
+                            <i class='bx bx-check-circle'></i>
+                            <h3>Comment Submitted!</h3>
+                            <p>Thank you for contributing to the discussion.</p>
+                            <button class="btn btn-outline" onclick="resetForm()">Post Another Comment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about-us-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Probably<span>News</span></h2>
+                <p>Minimalist design focusing on simplicity, modernity, user-friendliness, and responsiveness across all screens.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/laurentxkeith" target="_blank"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://instagram.com/laurent.howwasurday" target="_blank"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html">Editor's Pick</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="about-us.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our weekly newsletter.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address..." required>
+                    <button type="submit" class="btn btn-primary"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ProbablyNews. Framework by Agent L.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

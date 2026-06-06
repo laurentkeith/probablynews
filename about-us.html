@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ProbablyNews</title>
+    <!-- Google Fonts: Inter and Prompt (for Thai typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for modern icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .team-section {
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+            max-width: 900px;
+            margin: 4rem auto 0;
+        }
+        .team-member {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 3rem 2rem;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px var(--border-light);
+            border-color: transparent;
+        }
+        .member-photo {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid var(--accent-light);
+            margin-bottom: 2rem;
+        }
+        .member-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .member-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-family: var(--font-thai);
+        }
+        .member-alias {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        .member-roles {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        .member-social {
+            display: flex;
+            gap: 1rem;
+            margin-top: auto;
+        }
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            font-size: 1.35rem;
+        }
+        .social-btn:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">Probably<span>News</span></a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html">Editor's Pick</a></li>
+                    <li><a href="about-us.html" class="active">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-outline" aria-label="Search"><i class='bx bx-search'></i></button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+        <!-- Hero Section -->
+        <section class="team-section fade-in">
+            <div class="container">
+                <div class="section-header" style="justify-content: center; margin-bottom: 1rem;">
+                    <h2>Behind <span class="highlight">ProbablyNews</span></h2>
+                </div>
+                <p style="max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem; color: var(--text-secondary);">
+                    We are dedicated to being the true voice of the campus, sharing opinions, exploring features, and bringing important issues to light. Meet the team that makes it happen.
+                </p>
+
+                <div class="team-grid">
+                    <!-- Team Member 1 -->
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="images/nonthawat.jpg" alt="Nonthawat Srimueang" onerror="this.src='https://ui-avatars.com/api/?name=Nonthawat+S&size=200&background=EFF6FF&color=2563EB&font-size=0.33'">
+                        </div>
+                        <h3 class="member-name">Nonthawat Srimueang</h3>
+                        <p class="member-alias">(Laurent Keith)</p>
+                        <p class="member-roles">Writer <br> Photographer <br> Website moderator</p>
+                        
+                        <div class="member-social">
+                            <a href="https://instagram.com/laurent.howwasurday" target="_blank" class="social-btn" title="Instagram">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                            <a href="mailto:laurentxkeith@gmail.com" class="social-btn" title="Email">
+                                <i class='bx bx-envelope'></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="images/nannapat.jpg" alt="Nannapat Thongkhum" onerror="this.src='https://ui-avatars.com/api/?name=Nannapat+T&size=200&background=EFF6FF&color=2563EB&font-size=0.33'">
+                        </div>
+                        <h3 class="member-name">Nannapat Thongkhum</h3>
+                        <p class="member-alias" style="visibility: hidden;">&nbsp;</p> <!-- Spacing alignment -->
+                        <p class="member-roles">Writer <br> Photographer <br> Co-worker</p>
+                        
+                        <div class="member-social">
+                            <a href="https://instagram.com/choserpent" target="_blank" class="social-btn" title="Instagram">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                            <a href="mailto:choserpent11@gmail.com" class="social-btn" title="Email">
+                                <i class='bx bx-envelope'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about-us-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Probably<span>News</span></h2>
+                <p>Minimalist design focusing on simplicity, modernity, user-friendliness, and responsiveness across all screens.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/laurentxkeith" target="_blank"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://instagram.com/laurent.howwasurday" target="_blank"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html">Editor's Pick</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="about-us.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our weekly newsletter.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address..." required>
+                    <button type="submit" class="btn btn-primary"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ProbablyNews. Framework by Agent L.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

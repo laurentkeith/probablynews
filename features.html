@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | ProbablyNews</title>
+    <!-- Google Fonts: Inter and Prompt (for Thai typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for modern icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">Probably<span>News</span></a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html" class="active">Features</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html">Editor's Pick</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-outline" aria-label="Search"><i class='bx bx-search'></i></button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <main style="padding-top: 120px; padding-bottom: 4rem;">
+        <article class="article-container fade-in">
+            <!-- Breadcrumb -->
+            <div class="article-breadcrumb">
+                <a href="index.html">Home</a> <i class='bx bx-chevron-right'></i>
+                <a href="features.html">Features</a> <i class='bx bx-chevron-right'></i>
+                <span>Risky Riding Spots</span>
+            </div>
+
+            <!-- Article Header -->
+            <div class="article-header">
+                <div class="article-meta-top">
+                    <span class="tag tag-accent">Features</span>
+                    <span class="read-time"><i class='bx bx-time-five'></i> 2 mins to read</span>
+                </div>
+                
+                <h1 class="article-title">Ranking UBU’s riskiest riding spots</h1>
+                
+                <div class="article-author">
+                    <div class="author-info">
+                        <div class="author-avatar"><i class='bx bxs-user-circle'></i></div>
+                        <div class="author-details">
+                            <strong>By: Nonthawat Srimueang & Nannapat Thongkhum</strong>
+                            <span>March 16, 2026</span>
+                        </div>
+                    </div>
+                    <div class="article-share">
+                        <button class="btn btn-sm btn-outline"><i class='bx bx-link'></i> Share</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Image -->
+            <figure class="article-featured-image">
+                <img src="images/riskyroad.jpg" alt="A risky lane at UBU" onerror="this.src='https://images.unsplash.com/photo-1518175510-44ec4df9fb27?q=80&w=1200&auto=format&fit=crop'">
+                <figcaption>Photo caption: A risky lane. (Photo credit: มออู้บู้ร้อยวันพันเรื่อง Facebook group)</figcaption>
+            </figure>
+
+            <!-- Article Body -->
+            <div class="article-body">
+                <p class="lead-text">
+                    Every day many students ride motorcycles the wrong way on the road in front of UBU, where barriers force riders into tight spaces. Sudden turns and careless lane cuts make the area especially dangerous during rush hour.
+                </p>
+
+                <p>The problem is frequent vehicle accidents across UBU. Risky riding behaviors, such as riding the wrong way, sudden turns without signals, and cutting in front of other vehicles, have made accidents a recurring problem, especially during busy hours.</p>
+
+                <blockquote class="article-quote">
+                    <i class='bx bxs-quote-alt-left quote-icon'></i>
+                    <p>“I feel nervous every time I ride past the front gate, some riders suddenly turn without using signals, and it almost caused an accident last week.”</p>
+                    <cite>— 4th year English and Communication student</cite>
+                </blockquote>
+
+                <blockquote class="article-quote">
+                    <i class='bx bxs-quote-alt-left quote-icon'></i>
+                    <p>“In my opinion, the road in front of UBU at gate 1 is the most dangerous because some students ride fast to catch the green light and the road near canteen 2 is also risky because many students pass there every day, and some are turned without using signal, another dangerous spot is the road in front of the Faculty of Liberal Arts because there are many potholes that may cause accidents.”</p>
+                    <cite>— Nonthawat, 4th year English and Communication student</cite>
+                </blockquote>
+
+                <p>UBU is one of the largest universities in the province, with thousands of students travelling across campus every day. While the roads are wide enough, traffic becomes heavier during peak hours, especially between 4.00-6.00 p.m. when students leave classes and head to nearby markets. Compared to quieter morning hours, the number of risky maneuvers increases significantly in the evening.</p>
+
+                <p>As the sun sets and students rush out of the campus, the same risky turns and sudden lane changes continue. For many students, riding through UBU is no longer just a daily routine, it has become a moment of caution and constant alertness.</p>
+            </div>
+
+            <!-- Article Footer Tags -->
+            <div class="article-footer-tags">
+                <span class="tag">Features</span>
+                <span class="tag">Traffic</span>
+                <span class="tag">UBU</span>
+                <span class="tag">Student Voices</span>
+                <span class="tag">Safety</span>
+            </div>
+
+            <hr style="border: none; border-top: 1px solid var(--border); margin: 4rem 0;">
+
+            <!-- Student Voice Section embedded in article -->
+            <div id="student-voice" class="voice-section fade-in" style="padding: 0; margin-bottom: 0;">
+                <div class="voice-container" style="grid-template-columns: 1fr; padding: 3rem; gap: 2rem;">
+                    <div class="voice-header" style="text-align: center;">
+                        <h2>Share Your <span class="highlight">Thoughts</span></h2>
+                        <p>Have you encountered risky riding at UBU? Share your thoughts below.</p>
+                    </div>
+                    
+                    <div class="feedback-wrapper">
+                        <form id="feedback-form" class="feedback-form" onsubmit="event.preventDefault(); submitFeedback();">
+                            <div class="form-group" style="display: none;">
+                                <!-- Auto-select category for article comment -->
+                                <select id="feedback-category" required>
+                                    <option value="feature-comment" selected>Feature Comment</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="feedback-message">Your Comment</label>
+                                <textarea id="feedback-message" rows="4" placeholder="Share your perspective..." required></textarea>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <div class="anonymous-toggle">
+                                    <input type="checkbox" id="post-anonymous">
+                                    <label for="post-anonymous">Post Anonymously</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%;">Submit Comment <i class='bx bx-comment-detail'></i></button>
+                            </div>
+                        </form>
+                        
+                        <div id="success-state" class="success-state hidden">
+                            <i class='bx bx-check-circle'></i>
+                            <h3>Comment Submitted!</h3>
+                            <p>Thank you for contributing to the discussion.</p>
+                            <button class="btn btn-outline" onclick="resetForm()">Post Another Comment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about-us-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Probably<span>News</span></h2>
+                <p>Minimalist design focusing on simplicity, modernity, user-friendliness, and responsiveness across all screens.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/laurentxkeith" target="_blank"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://instagram.com/laurent.howwasurday" target="_blank"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campus-issues.html">Campus Issues</a></li>
+                    <li><a href="opinion.html">Opinion / Editorials</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="editors-pick.html">Editor's Pick</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="about-us.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our weekly newsletter.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address..." required>
+                    <button type="submit" class="btn btn-primary"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ProbablyNews. Framework by Agent L.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
